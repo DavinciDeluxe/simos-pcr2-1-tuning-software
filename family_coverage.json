@@ -15,7 +15,7 @@
   "matched_variants_count": 435,
   "brands": {
     "AUDI": [
-      "PCR 2.1",
+      "PCR2.1",
       "SIMOS",
       "SIMOS PCR 2.1",
       "SIMOS10",
@@ -73,7 +73,7 @@
       "SIMOSV2"
     ],
     "BENTLEY": [
-      "PCR 2.1",
+      "PCR2.1",
       "SIMOS",
       "SIMOS PCR 2.1",
       "SIMOS10",
@@ -127,7 +127,7 @@
       "SIMOS9.X"
     ],
     "CUPRA": [
-      "PCR 2.1",
+      "PCR2.1",
       "SIMOS",
       "SIMOS PCR 2.1",
       "SIMOS10",
@@ -184,7 +184,7 @@
       "SIMOS18"
     ],
     "LAMBORGHINI": [
-      "PCR 2.1",
+      "PCR2.1",
       "SIMOS",
       "SIMOS PCR 2.1",
       "SIMOS10",
@@ -247,7 +247,7 @@
       "SIMOS18"
     ],
     "PORSCHE": [
-      "PCR 2.1",
+      "PCR2.1",
       "SIMOS",
       "SIMOS PCR 2.1",
       "SIMOS10",
@@ -301,7 +301,7 @@
       "SIMOS9.X"
     ],
     "SEAT": [
-      "PCR 2.1",
+      "PCR2.1",
       "SIMOS",
       "SIMOS PCR 2.1",
       "SIMOS10",
@@ -355,7 +355,7 @@
       "SIMOS9.X"
     ],
     "SKODA": [
-      "PCR 2.1",
+      "PCR2.1",
       "SIMOS",
       "SIMOS 3PG 1509",
       "SIMOS PCR 2.1",
@@ -412,7 +412,7 @@
       "SIMOSPPD1.2"
     ],
     "VOLKSWAGEN": [
-      "PCR 2.1",
+      "PCR2.1",
       "SIMOS",
       "SIMOS 3PE 4726",
       "SIMOS PCR 2.1",
